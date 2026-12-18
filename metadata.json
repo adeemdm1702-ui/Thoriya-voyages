@@ -1,0 +1,6 @@
+{
+  "name": "THORIYA VOYAGES — The Umrah Experience",
+  "description": "تجربة رقمية سينمائية فاخرة لرحلة العمرة من وكالة THORIYA VOYAGES – فرع تيارت.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
